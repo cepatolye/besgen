@@ -13,6 +13,13 @@ Konu sırası ve sınırlar: MEB Matematik (5-8) ve Fen Bilimleri (3-8) Dersi Ö
 ## Dosyalar
 `mat-1.js`, `mat-2.js`, `fen.js`, `turkce.js`, `sosyal.js`, `ing.js`, `din.js` içerik · `cizim.js`, `fen-cizim.js` çizimler · `lab.js`, `fen-lab.js`, `turkce-lab.js`, `sosyal-lab.js`, `ing-lab.js`, `din-lab.js` etkinlikler · `sosyal-harita.js` harita verisi (iller: turkey-map-react, MIT; ülkeler: Natural Earth) · `gelistirici.js` bütün sayfaları gezme ve not alma ekranı · `cekirdek.js` motor · `karalama.js` karalama kâğıdı
 
+## v9.0 (30 Aralık 2026)
+
+- **Ders anlatımı yenilendi.** Anlatım artık soruyla başlamaz. Akış: açılış hikâyesi, kart kart anlatım (kısa not "Defterine" kutusunda), akılda kalsın, kapat ve hatırla, en sonda ders sorusu.
+- **Sesli ders:** Telefon anlatımı cümle cümle okur, okunan cümle belirginleşir. "Durdur" seçimi hatırlanır.
+- Matematiğin 32 konusunun anlatımı yazıldı. Öbür derslerde yeni akış çalışır, anlatım metinleri sırayla eklenecek.
+- Yeni dosyalar: `anlatim.js` (akış ve ses), `anlatim-mat.js` (metinler: `ANL[konu] = [hikâye, [kart anlatımları], [başlık, akılda kalsın]]`).
+
 ## v8.0 (30 Aralık 2026)
 
 - **Ortak deneme:** Altı dersten 18 ya da 36 soru, okulda bu haftaya kadar işlenen konulardan. Süre yok, sorular arasında gezilir, yarıda bırakılıp aynı sorulardan sürer. Sonuçta ders ders durum, geçen denemeyle kıyas ve bütün çözümler var.
