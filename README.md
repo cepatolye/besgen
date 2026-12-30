@@ -13,6 +13,12 @@ Konu sırası ve sınırlar: MEB Matematik (5-8) ve Fen Bilimleri (3-8) Dersi Ö
 ## Dosyalar
 `mat-1.js`, `mat-2.js`, `fen.js`, `turkce.js`, `sosyal.js`, `ing.js`, `din.js` içerik · `cizim.js`, `fen-cizim.js` çizimler · `lab.js`, `fen-lab.js`, `turkce-lab.js`, `sosyal-lab.js`, `ing-lab.js`, `din-lab.js` etkinlikler · `sosyal-harita.js` harita verisi (iller: turkey-map-react, MIT; ülkeler: Natural Earth) · `gelistirici.js` bütün sayfaları gezme ve not alma ekranı · `cekirdek.js` motor · `karalama.js` karalama kâğıdı
 
+## v9.5 (30 Aralık 2026)
+
+- **İngilizce ders anlatımı:** 26 konunun hikâyesi, kart anlatımları ve akılda kalsın bölümü yazıldı. Anlatım Türkçe, içindeki İngilizce sözler İngilizce sesle okunur.
+- **57 konuşan sahne:** Resme dokununca cümle değişir ve İngilizce okunur, yanında ayrı ses düğmesi vardır. Örnek: saatin kolunu çevirmek, kediyi kutunun içine, üstüne, altına koymak, s harfinin does'a zıplaması.
+- Yeni dosyalar: `anlatim-ing.js`, `hareket-ing.js`.
+
 ## v9.4 (30 Aralık 2026)
 
 - **Sosyal Bilgiler ders anlatımı:** 22 konunun hikâyesi, kart anlatımları ve akılda kalsın bölümü yazıldı.
