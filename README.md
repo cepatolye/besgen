@@ -13,6 +13,12 @@ Konu sırası ve sınırlar: MEB Matematik (5-8) ve Fen Bilimleri (3-8) Dersi Ö
 ## Dosyalar
 `mat-1.js`, `mat-2.js`, `fen.js`, `turkce.js`, `sosyal.js`, `ing.js`, `din.js` içerik · `cizim.js`, `fen-cizim.js` çizimler · `lab.js`, `fen-lab.js`, `turkce-lab.js`, `sosyal-lab.js`, `ing-lab.js`, `din-lab.js` etkinlikler · `sosyal-harita.js` harita verisi (iller: turkey-map-react, MIT; ülkeler: Natural Earth) · `gelistirici.js` bütün sayfaları gezme ve not alma ekranı · `cekirdek.js` motor · `karalama.js` karalama kâğıdı
 
+## v9.2 (30 Aralık 2026)
+
+- **Fen Bilimleri ders anlatımı:** 24 konunun hikâyesi, kart anlatımları ve akılda kalsın bölümü yazıldı.
+- **59 hareketli Fen sahnesi:** Ay'ı yörüngesinde gezdirip evresini görmek, lambayı yaklaştırıp gölgeyi büyütmek, pistonu itip havayı sıkıştırmak, anahtarı kapatıp ampulü yakmak. Tanecikler ve elektrik kendiliğinden hareket eder.
+- Yeni dosyalar: `anlatim-fen.js`, `hareket-fen.js`.
+
 ## v9.1 (30 Aralık 2026)
 
 - **Hareketli çizimler:** Matematiğin 32 konusunda 89 sahne. Sahne kart açılınca kendi oynar, sonra öğrenci resmi parmağıyla ya da alttaki çubukla değiştirir, altyazı anında güncellenir. Örnek: açıyı açıp kapatmak, üçgenin köşelerini koparıp dizmek, karıncayı çevrede yürütmek, grafiğin alt katlarını gömmek.
