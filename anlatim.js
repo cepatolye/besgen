@@ -6,11 +6,13 @@ const oTemiz=t=>t.replace(/\{([^{}/]+)\/([^{}/]+)\}/g," $1 bölü $2 ").replace(
 // ---------- ses: Türkçe cümle, içinde ~...~ varsa o bölüm İngilizce sesle ----------
 let okuNo=0;
 const trSes=()=>{if(!SESLI)return false;const V=speechSynthesis.getVoices();return !V.length||V.some(v=>/^tr/i.test(v.lang))};
-const sus=()=>{okuNo++;if(SESLI)speechSynthesis.cancel()};
+let okuSon=null;const sus=()=>{okuNo++;const s=okuSon;okuSon=null;if(SESLI)speechSynthesis.cancel();if(s)s()};
+// karttaki başka bir ses düğmesine basılınca ders sesi susar
+document.addEventListener("click",e=>{if(okuSon&&e.target.closest(".dn,[data-en]"))sus()},true);
 // C cümlelerini sırayla okur; her cümle başlarken bas(i), hepsi bitince son() çağrılır
-const okuSira=(C,bas,son)=>{sus();const no=okuNo,V=speechSynthesis.getVoices(),ses=(d)=>V.find(v=>d==="en"?/^en[-_]GB/i.test(v.lang):/^tr/i.test(v.lang))||(d==="en"?V.find(v=>/^en/i.test(v.lang)):null);
+const okuSira=(C,bas,son)=>{sus();okuSon=son;const no=okuNo,V=speechSynthesis.getVoices(),ses=(d)=>V.find(v=>d==="en"?/^en[-_]GB/i.test(v.lang):/^tr/i.test(v.lang))||(d==="en"?V.find(v=>/^en/i.test(v.lang)):null);
  const P=C.flatMap((c,i)=>c.split(/(~[^~]+~)/).filter(x=>/[\p{L}\p{N}]/u.test(x)).map((x,j)=>({i,b:!j,d:x[0]==="~"?"en":"tr",t:oTemiz(x)})));
- const git=k=>{if(no!==okuNo)return;if(k>=P.length)return son();const p=P[k];if(p.b)bas(p.i);const u=new SpeechSynthesisUtterance(p.t);u.lang=p.d==="en"?"en-GB":"tr-TR";u.rate=p.d==="en"?.85:.98;const v=ses(p.d);if(v)u.voice=v;let bt=0;const d=()=>{if(!bt){bt=1;clearTimeout(z);setTimeout(()=>git(k+1),p.i!==(P[k+1]||p).i?180:0)}};const z=setTimeout(d,3500+p.t.length*130);u.onend=d;u.onerror=d;speechSynthesis.speak(u)};git(0)};
+ const git=k=>{if(no!==okuNo)return;if(k>=P.length){okuSon=null;return son()}const p=P[k];if(p.b)bas(p.i);const u=new SpeechSynthesisUtterance(p.t);u.lang=p.d==="en"?"en-GB":"tr-TR";u.rate=p.d==="en"?.85:.98;const v=ses(p.d);if(v)u.voice=v;let bt=0;const d=()=>{if(!bt){bt=1;clearTimeout(z);setTimeout(()=>git(k+1),p.i!==(P[k+1]||p).i?180:0)}};const z=setTimeout(d,3500+p.t.length*130);u.onend=d;u.onerror=d;speechSynthesis.speak(u)};git(0)};
 document.addEventListener("visibilitychange",()=>{if(document.hidden)sus()});
 // ---------- kapat ve hatırla: kartlardaki işaretli sözcükler gizlenir ----------
 const hatirla=d=>{const O=[];d.kart.forEach(k=>{const L=k[2].split("\n").flatMap(p=>p.split(/(?<=[.!?])\s+(?=\S)/)).filter(c=>{const m=c.match(/\*([^*]+)\*/g);return !/^Karta /.test(c)&&m&&m.length<3&&c.length>16&&c.length<130&&c.replace(/\*[^*]+\*/g,"").replace(/[^\p{L}]/gu,"").length>9&&!/^\d\)$/.test(c)});if(L.length)O.push(L[0]);if(L[1]&&d.kart.length<4)O.push(L[1])});return O.slice(0,5)};

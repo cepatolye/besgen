@@ -12,7 +12,7 @@ Kaynak: MEB'in 2026-2027'de 5. sınıfta uygulanan Türkiye Yüzyılı Maarif Mo
 | 6 | Din Kültürü ve Ahlak Bilgisi | 5 ünite, 21 konu | v6.0, bitti |
 | 7 | Arayüz | 4. sınıf ile LGS arası ton: beşgen dolma animasyonu, büyüyen desen, kendi rekorları, renk teması | v7.0, bitti |
 | 8 | Bütün dersler | Ortak deneme, zayıf konuya göre haftalık plan, anlatım kartlarını sesli okuma | v8.0, bitti |
-| 9 | Ders anlatımı | Hikâyeli, sesli anlatım: Matematik bitti (v9.0), 89 hareketli sahnesiyle (v9.1). Fen bitti, 59 sahneyle (v9.2). Sırada Türkçe, Sosyal, İngilizce, Din | sürüyor |
+| 9 | Ders anlatımı | Hikâyeli, sesli anlatım: Matematik bitti (v9.0), 89 hareketli sahnesiyle (v9.1). Fen bitti, 59 sahneyle (v9.2). Türkçe bitti, 66 sahneyle (v9.3). Sırada Sosyal, İngilizce, Din | sürüyor |
 | 10 | Düzeltmeler | Kemal'in notları, gerçek öğrenciyle deneme, son inceleme | sırada |
 
 ## Yeni ders ekleme
