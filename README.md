@@ -13,6 +13,10 @@ Konu sırası ve sınırlar: MEB Matematik (5-8) ve Fen Bilimleri (3-8) Dersi Ö
 ## Dosyalar
 `mat-1.js`, `mat-2.js`, `fen.js`, `turkce.js`, `sosyal.js`, `ing.js`, `din.js` içerik · `cizim.js`, `fen-cizim.js` çizimler · `lab.js`, `fen-lab.js`, `turkce-lab.js`, `sosyal-lab.js`, `ing-lab.js`, `din-lab.js` etkinlikler · `sosyal-harita.js` harita verisi (iller: turkey-map-react, MIT; ülkeler: Natural Earth) · `gelistirici.js` bütün sayfaları gezme ve not alma ekranı · `cekirdek.js` motor · `karalama.js` karalama kâğıdı · `bildir.js` hata bildirme
 
+## v11.4.1 (30 Aralık 2026)
+
+- Hata e-postasının konusunda ve ilk satırında uygulama adı ile sürüm yazar.
+
 ## v11.4 (30 Aralık 2026)
 
 - **Hataları gönder** artık adresi ve metni hazır bir e-posta açar.
