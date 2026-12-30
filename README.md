@@ -1,17 +1,20 @@
 # Beşgen
 
-5. sınıf matematiği için internetsiz çalışan telefon uygulaması. 7 tema, 32 konu.
+5. sınıf dersleri için internetsiz çalışan telefon uygulaması. Şimdilik Matematik (32 konu) ve Fen Bilimleri (24 konu). Sıradaki dersler: `YOL.md`.
 
 - **Akış:** önce tahmin, kısa anlatım kartları, dokunarak deneme, beş soru, yazılı sorusu, özet.
 - **Beşgen:** ilk denemede bilinen her soru bir köşeyi doldurur. Dört köşe konuyu geçirir, eksik köşeler yeniden sorulur.
 - **Tekrar:** yanlış soru 1 gün sonra, ardından 3 gün sonra geri gelir.
 - **Yazılı provası:** seçilen temalardan 10 soru, ipucu yok, sonuç en sonda.
-- **Sorular:** 150 yazılı soru, 59 soru üreteci (sayıları her seferinde değişir).
+- **Sorular:** 255 hazır soru, 99 soru üreteci (sayıları her seferinde değişir).
 
-Konu sırası ve sınırlar: MEB Ortaokul Matematik Dersi Öğretim Programı (2026), 5. sınıf. Resmî bir MEB uygulaması değildir. Reklam ve hesap yok, ilerleme yalnız cihazda durur. Yazı tipi: Lexend (SIL OFL 1.1).
+Konu sırası ve sınırlar: MEB Matematik (5-8) ve Fen Bilimleri (3-8) Dersi Öğretim Programları (2026), 5. sınıf. Resmî bir MEB uygulaması değildir. Reklam ve hesap yok, ilerleme yalnız cihazda durur. Yazı tipi: Lexend (SIL OFL 1.1).
 
 ## Dosyalar
-`mat-1.js`, `mat-2.js` içerik · `cizim.js` çizimler · `lab.js` etkinlikler · `cekirdek.js` motor · `karalama.js` karalama kâğıdı
+`mat-1.js`, `mat-2.js`, `fen.js` içerik · `cizim.js`, `fen-cizim.js` çizimler · `lab.js`, `fen-lab.js` etkinlikler · `cekirdek.js` motor · `karalama.js` karalama kâğıdı
+
+## v2.0 (30 Aralık 2026)
+Uygulama çok dersli oldu. Fen Bilimleri eklendi: 7 ünite, 24 konu, 8 yeni sanal deney. Ana sayfada en uzun süredir çalışılmayan ders öne gelir. Yazılı provası ve gelişim sayfası iki dersi de kapsar.
 
 ## v1.0 (30 Aralık 2026)
 İlk sürüm: matematik.

@@ -1,5 +1,8 @@
 "use strict";
 // 5. sınıf matematik, ilk üç tema. Kaynak: MEB Ortaokul Matematik Dersi Öğretim Programı (2026), MAT.5.3, MAT.5.1 (1), MAT.5.4.
+// Yeni ders eklemek: DERS'e bir satır, TEMA'ya temaları ({ders:"..."}), KONU'ya konuları. Yol haritası YOL.md'de.
+const DERS=[{id:"mat",ad:"Matematik",i:"π",r:"#2563c9",tkv:x=>x>=914?x<1106?"g":x<1225?"s":"a":x<208?"a":x<326?"k":x<430?"v":x<528?"c":x<=625?"o":""}];
+const SIRADA=["Türkçe","Sosyal Bilgiler","İngilizce","Din Kültürü"];
 const TEMA=[
 {id:"g",ad:"Geometrik Şekiller",alt:"Açılar, doğrular, çokgenler, çember",r:"#2563c9",ev:"Mutfakta üç dik açı, bir geniş açı ve iki paralel çizgi bulsun. Bulduklarını size göstersin."},
 {id:"s",ad:"Sayılar ve Problemler",alt:"Milyonlar, milyarlar ve dört işlem",r:"#c2410c",ev:"Bir market fişini birlikte inceleyin. Toplamı önce tahmin etsin, sonra hesaplasın."},
@@ -8,6 +11,7 @@ const TEMA=[
 {id:"v",ad:"Veri ve Grafik",alt:"Araştırma sorusu, tablo, grafik",r:"#5b3fb5",ev:"Ailede en sevilen yemeği araştırsın. Bir tablo ve bir sütun grafiği çizip sonucu sofrada sunsun."},
 {id:"c",ad:"İşlemlerle Cebir",alt:"Eşitlik, işlem önceliği, örüntü",r:"#8a5a00",ev:"Kumbarada 20 lira varken her gün 5 lira atılırsa 30 gün sonra kaç lira olur? Tek tek saymadan bulsun."},
 {id:"o",ad:"Olasılık",alt:"İmkânsızdan kesine",r:"#3f7d20",ev:"Akşam sofrada herkes yarın olabilecek bir olay söylesin. Az mı, çok mu olasılıklı, birlikte tartışın."}];
+TEMA.forEach(t=>t.ders="mat");
 const YAZI=(()=>{const B=["","bir","iki","üç","dört","beş","altı","yedi","sekiz","dokuz"],O_=["","on","yirmi","otuz","kırk","elli","altmış","yetmiş","seksen","doksan"];const u=n=>[n>99?(n>199?B[n/100|0]+" ":"")+"yüz":"",O_[(n/10|0)%10],B[n%10]].filter(Boolean).join(" ");return n=>{const p=[];["milyar","milyon","bin",""].forEach((ad,i)=>{const b=Math.floor(n/10**(9-3*i))%1000;if(b)p.push(ad==="bin"&&b===1?"bin":u(b)+(ad?" "+ad:""))});return p.join(" ")}})();
 const KONU=[
 // ==================== GEOMETRİK ŞEKİLLER ====================
