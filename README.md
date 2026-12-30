@@ -13,6 +13,15 @@ Konu sırası ve sınırlar: MEB Matematik (5-8) ve Fen Bilimleri (3-8) Dersi Ö
 ## Dosyalar
 `mat-1.js`, `mat-2.js`, `fen.js`, `turkce.js`, `sosyal.js`, `ing.js`, `din.js` içerik · `cizim.js`, `fen-cizim.js` çizimler · `lab.js`, `fen-lab.js`, `turkce-lab.js`, `sosyal-lab.js`, `ing-lab.js`, `din-lab.js` etkinlikler · `sosyal-harita.js` harita verisi (iller: turkey-map-react, MIT; ülkeler: Natural Earth) · `gelistirici.js` bütün sayfaları gezme ve not alma ekranı · `cekirdek.js` motor · `karalama.js` karalama kâğıdı
 
+## v10.0 (30 Aralık 2026)
+
+- **Yedinci ders: Bilişim Teknolojileri ve Yazılım.** MEB programındaki 6 tema, 26 konu: bilişim ve hayatımız, dijital ürün tasarımı, ağlar, etik ve güvenlik, yapay zekâ, yazılım ve kodlama. Toplam 176 konu.
+- **Robot kodlama tahtası:** Öğrenci ileri, dön, tekrarla ve "yol kapalıysa dön" bloklarını dizer, robot satır satır çalıştırır. Hatalı kodu onarma ve en az blokla çözme görevleri var.
+- **Piksel boyama** (satır kodundan resim) ve **VE, VEYA, DEĞİL lambaları**.
+- 26 konuda hikâyeli, sesli anlatım ve 78 hareketli sahne.
+- Ortak deneme altı dersle sürüyor, Bilişim soruları yazılı provasında seçilebilir.
+- Yeni dosyalar: `bilisim-lab.js`, `bilisim.js`, `anlatim-bil.js`, `hareket-bil.js`.
+
 ## v9.6 (30 Aralık 2026)
 
 - **Din Kültürü ders anlatımı:** 21 konunun hikâyesi, kart anlatımları ve akılda kalsın bölümü yazıldı. Böylece altı dersin hepsinde konu önce anlatılıyor, soru sonra geliyor.

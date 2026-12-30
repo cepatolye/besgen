@@ -13,7 +13,7 @@ Kaynak: MEB'in 2026-2027'de 5. sınıfta uygulanan Türkiye Yüzyılı Maarif Mo
 | 7 | Arayüz | 4. sınıf ile LGS arası ton: beşgen dolma animasyonu, büyüyen desen, kendi rekorları, renk teması | v7.0, bitti |
 | 8 | Bütün dersler | Ortak deneme, zayıf konuya göre haftalık plan, anlatım kartlarını sesli okuma | v8.0, bitti |
 | 9 | Ders anlatımı | Hikâyeli, sesli anlatım: Matematik bitti (v9.0), 89 hareketli sahnesiyle (v9.1). Fen bitti, 59 sahneyle (v9.2). Türkçe bitti, 66 sahneyle (v9.3). Sosyal bitti, 73 sahneyle (v9.4). İngilizce bitti, 57 sahneyle (v9.5). Din Kültürü bitti, 63 sahneyle (v9.6). Altı ders tamam | bitti |
-| 10 | Bilişim Teknolojileri ve Yazılım | Zorunlu ders, haftada 2 saat, 6 tema. Yedinci ders olarak eklenecek | öneri |
+| 10 | Bilişim Teknolojileri ve Yazılım | 6 tema, 26 konu, 78 sahne. Robot kodlama tahtası, piksel boyama, mantık anahtarları | v10.0, bitti |
 | 11 | Düzeltmeler | Kemal'in notları, gerçek öğrenciyle deneme, son inceleme | sırada |
 
 ## Yeni ders ekleme
@@ -21,4 +21,5 @@ Kaynak: MEB'in 2026-2027'de 5. sınıfta uygulanan Türkiye Yüzyılı Maarif Mo
 2. Konu alanları: `m` tahmin sorusu · `kart` [çizim, başlık, metin] · `bal` ["p" pratik yol ya da "d" hata, metin] · `lab` [etkinlik, veri, yönerge] · `q` sorular · `u` üreteçler · `sz` kelime yarışı listesi [resim, İngilizce, Türkçe] · `oz` özet · `y` yazılı sorusu.
 3. Soru: `[soru, ["doğru","yanlış|neden yanlış"], açıklama, {v,ip,b}]` ya da `[soru, sayı, açıklama, {...}]`. Cevap düz metinse öğrenci yazar. `~söz~` dokununca İngilizce okunur. İlk seçenek hep doğru, uygulama karıştırır.
 4. Konu ve tema kimlikleri benzersiz olmalı, yayından sonra değişmemeli (ilerleme bunlarla kayıtlı).
-5. `index.html` ve `sw.js` listelerine dosyayı ekle, `sw.js` sürümünü artır, `SIRADA` listesinden dersi çıkar.
+5. Ders rengi `DRN` ve simgesi `IKN` (`arayuz.js`), anlatım `ANL`, sahneler `HRK`, giriş resmi `HGR`.
+6. `index.html` ve `sw.js` listelerine dosyayı ekle, `sw.js` sürümünü artır, `SIRADA` listesinden dersi çıkar.
