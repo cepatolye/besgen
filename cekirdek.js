@@ -1,6 +1,6 @@
 "use strict";
 // Beşgen: durum, gezinme, soru motoru, konu akışı, tekrar, yazılı provası, rapor.
-const SURUM="11.0",KEY="besgen.v1";
+const SURUM="11.1",KEY="besgen.v1";
 const DEF={ad:"",ses:true,rahat:false,k:{},gor:{},yn:{},son:{},gun:{},kart:{},yz:{},yazili:[],dz:[],tema:"deniz",hdf:0,sr:0,srm:0,rek:{},kt:{},kd:{},dn:null,dnm:[],dnk:[],pl:null,dinle:1,oy:{}};
 let S=Object.assign({},DEF);try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
 const kaydet=()=>{if(window.GEL)return;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};

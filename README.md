@@ -13,12 +13,16 @@ Konu sırası ve sınırlar: MEB Matematik (5-8) ve Fen Bilimleri (3-8) Dersi Ö
 ## Dosyalar
 `mat-1.js`, `mat-2.js`, `fen.js`, `turkce.js`, `sosyal.js`, `ing.js`, `din.js` içerik · `cizim.js`, `fen-cizim.js` çizimler · `lab.js`, `fen-lab.js`, `turkce-lab.js`, `sosyal-lab.js`, `ing-lab.js`, `din-lab.js` etkinlikler · `sosyal-harita.js` harita verisi (iller: turkey-map-react, MIT; ülkeler: Natural Earth) · `gelistirici.js` bütün sayfaları gezme ve not alma ekranı · `cekirdek.js` motor · `karalama.js` karalama kâğıdı
 
+## v11.1 (30 Aralık 2026)
+
+- **Dedektif** artık doğal yönden oynanır: öğrenci ipucuna uyan kartlara dokunur, uymayanlar kendiliğinden düşer.
+
 ## v11.0 (30 Aralık 2026)
 
 - **Oyun bölümü:** Alt menüde yeni sekme, beş oyun.
   - **Beşgen Fethi:** 24 bölgeli haritada soru bilerek bölge alınır, yanlışta sis yayılır. Yanlışlar tekrar listesine girer. Yarıda bırakılınca kaldığı yerden sürer.
   - **Türkiye Kâşifi:** Tarım, hayvancılık, iklim, yer altı ve gezi başlıklarında 43 keşif. Önce bölge, sonra şehir. Yanlışta yön tarifi verir.
-  - **Dedektif:** Konulara bağlı 18 dosya. İpuçlarına uymayanlar elenir, cevap her seferinde değişir.
+  - **Dedektif:** Konulara bağlı 18 dosya. Sona kalan bulunur, cevap her seferinde değişir.
   - **Sayı Avı:** Verilen sayılarla hedefe ulaşma, üç seviye. Her hedefin çözümü vardır.
   - **Robot Parkuru:** Üç bölgede 15 bölüm.
 - **Kendiliğinden büyüyen soru havuzu:** Oyunlar yalnız anlatımı bitirilen ya da köşesi dolan konulardan sorar (`ogr`, `havuz`).
