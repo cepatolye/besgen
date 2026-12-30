@@ -8,13 +8,14 @@ Kaynak: MEB'in 2026-2027'de 5. sınıfta uygulanan Türkiye Yüzyılı Maarif Mo
 | 2 | Fen Bilimleri | 7 ünite, 24 konu | v2.0, bitti |
 | 3 | Türkçe | 5 beceri alanı, 25 konu (okuduğunu anlama, söz varlığı, dil yapıları, yazım ve noktalama, yazma) | v3.0, bitti |
 | 4 | Sosyal Bilgiler | 6 öğrenme alanı, 22 konu, il ve komşu ülke haritaları | v4.0, bitti |
-| 5 | İngilizce | School Life, Classroom Life, Personal Life, Family Life, Life in the Neighbourhood & City, Life in the World, Life in Nature, Life in the Universe & Future | sırada |
-| 6 | Din Kültürü ve Ahlak Bilgisi | Allah İnancı, Namaz, Kur'an-ı Kerim, Peygamber Kıssaları, Mimarimizde Dinî Motifler | |
-| 7 | Bütün dersler | Ortak deneme, zayıf konuya göre haftalık plan, sesli okuma | |
+| 5 | İngilizce | 8 tema, 26 konu, seslendirme ve kelime yarışı | v5.0, bitti |
+| 6 | Din Kültürü ve Ahlak Bilgisi | Allah İnancı, Namaz, Kur'an-ı Kerim, Peygamber Kıssaları, Mimarimizde Dinî Motifler | sırada |
+| 7 | Arayüz | 4. sınıf ile LGS arası ton: beşgen dolma animasyonu, büyüyen desen, kendi rekoru, renk teması | |
+| 8 | Bütün dersler | Ortak deneme, zayıf konuya göre haftalık plan, sesli okuma | |
 
 ## Yeni ders ekleme
 1. `ders.js`: `DERS.push({id,ad,i,r,tkv})`, `TEMA.push({ders,id,ad,alt,r,ev})`, `KONU.push({...})`. Örnek: `fen.js`.
-2. Konu alanları: `m` tahmin sorusu · `kart` [çizim, başlık, metin] · `bal` ["p" pratik yol ya da "d" hata, metin] · `lab` [etkinlik, veri, yönerge] · `q` sorular · `u` üreteçler · `oz` özet · `y` yazılı sorusu.
-3. Soru: `[soru, ["doğru","yanlış|neden yanlış"], açıklama, {v,ip,b}]` ya da `[soru, sayı, açıklama, {...}]`. İlk seçenek hep doğru, uygulama karıştırır.
+2. Konu alanları: `m` tahmin sorusu · `kart` [çizim, başlık, metin] · `bal` ["p" pratik yol ya da "d" hata, metin] · `lab` [etkinlik, veri, yönerge] · `q` sorular · `u` üreteçler · `sz` kelime yarışı listesi [resim, İngilizce, Türkçe] · `oz` özet · `y` yazılı sorusu.
+3. Soru: `[soru, ["doğru","yanlış|neden yanlış"], açıklama, {v,ip,b}]` ya da `[soru, sayı, açıklama, {...}]`. Cevap düz metinse öğrenci yazar. `~söz~` dokununca İngilizce okunur. İlk seçenek hep doğru, uygulama karıştırır.
 4. Konu ve tema kimlikleri benzersiz olmalı, yayından sonra değişmemeli (ilerleme bunlarla kayıtlı).
 5. `index.html` ve `sw.js` listelerine dosyayı ekle, `sw.js` sürümünü artır, `SIRADA` listesinden dersi çıkar.
