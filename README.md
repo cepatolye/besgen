@@ -13,6 +13,10 @@ Konu sırası ve sınırlar: MEB Matematik (5-8) ve Fen Bilimleri (3-8) Dersi Ö
 ## Dosyalar
 `mat-1.js`, `mat-2.js`, `fen.js`, `turkce.js`, `sosyal.js`, `ing.js`, `din.js` içerik · `cizim.js`, `fen-cizim.js` çizimler · `lab.js`, `fen-lab.js`, `turkce-lab.js`, `sosyal-lab.js`, `ing-lab.js`, `din-lab.js` etkinlikler · `sosyal-harita.js` harita verisi (iller: turkey-map-react, MIT; ülkeler: Natural Earth) · `gelistirici.js` bütün sayfaları gezme ve not alma ekranı · `cekirdek.js` motor · `karalama.js` karalama kâğıdı · `yedek.js` hata bildirme ve yedek
 
+## v11.3.1 (30 Aralık 2026)
+
+- "Bu soruda hata mı var?" ders sonundaki "Şimdi sen söyle" sorusuna ve Türkiye Kâşifi sorularına da eklendi.
+
 ## v11.3 (30 Aralık 2026)
 
 - **"Bu soruda hata mı var?"** Cevaptan sonra her sorunun altında, prova ve deneme sonuçlarında her cevabın içinde. Soru, uygulamanın cevabı ve öğrencinin cevabı Gelişim sayfasında birikir, "Hataları gönder" ile paylaşılır. Öğrencinin adı yazılmaz.
