@@ -9,8 +9,8 @@ Kaynak: MEB'in 2026-2027'de 5. sınıfta uygulanan Türkiye Yüzyılı Maarif Mo
 | 3 | Türkçe | 5 beceri alanı, 25 konu (okuduğunu anlama, söz varlığı, dil yapıları, yazım ve noktalama, yazma) | v3.0, bitti |
 | 4 | Sosyal Bilgiler | 6 öğrenme alanı, 22 konu, il ve komşu ülke haritaları | v4.0, bitti |
 | 5 | İngilizce | 8 tema, 26 konu, seslendirme ve kelime yarışı | v5.0, bitti |
-| 6 | Din Kültürü ve Ahlak Bilgisi | Allah İnancı, Namaz, Kur'an-ı Kerim, Peygamber Kıssaları, Mimarimizde Dinî Motifler | sırada |
-| 7 | Arayüz | 4. sınıf ile LGS arası ton: beşgen dolma animasyonu, büyüyen desen, kendi rekoru, renk teması | |
+| 6 | Din Kültürü ve Ahlak Bilgisi | 5 ünite, 21 konu | v6.0, bitti |
+| 7 | Arayüz | 4. sınıf ile LGS arası ton: beşgen dolma animasyonu, büyüyen desen, kendi rekoru, renk teması | sırada |
 | 8 | Bütün dersler | Ortak deneme, zayıf konuya göre haftalık plan, sesli okuma | |
 
 ## Yeni ders ekleme
