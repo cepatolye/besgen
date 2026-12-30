@@ -7,8 +7,8 @@ Kaynak: MEB'in 2026-2027'de 5. sınıfta uygulanan Türkiye Yüzyılı Maarif Mo
 | 1 | Matematik | 7 tema, 32 konu | v1.0, bitti |
 | 2 | Fen Bilimleri | 7 ünite, 24 konu | v2.0, bitti |
 | 3 | Türkçe | 5 beceri alanı, 25 konu (okuduğunu anlama, söz varlığı, dil yapıları, yazım ve noktalama, yazma) | v3.0, bitti |
-| 4 | Sosyal Bilgiler | Birlikte Yaşamak, Evimiz Dünya, Ortak Mirasımız, Yaşayan Demokrasimiz, Hayatımızdaki Ekonomi, Teknoloji ve Sosyal Bilimler | sırada |
-| 5 | İngilizce | School Life, Classroom Life, Personal Life, Family Life, Life in the Neighbourhood & City, Life in the World, Life in Nature, Life in the Universe & Future | |
+| 4 | Sosyal Bilgiler | 6 öğrenme alanı, 22 konu, il ve komşu ülke haritaları | v4.0, bitti |
+| 5 | İngilizce | School Life, Classroom Life, Personal Life, Family Life, Life in the Neighbourhood & City, Life in the World, Life in Nature, Life in the Universe & Future | sırada |
 | 6 | Din Kültürü ve Ahlak Bilgisi | Allah İnancı, Namaz, Kur'an-ı Kerim, Peygamber Kıssaları, Mimarimizde Dinî Motifler | |
 | 7 | Bütün dersler | Ortak deneme, zayıf konuya göre haftalık plan, sesli okuma | |
 
