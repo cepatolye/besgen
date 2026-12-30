@@ -16,6 +16,7 @@ Kaynak: MEB'in 2026-2027'de 5. sınıfta uygulanan Türkiye Yüzyılı Maarif Mo
 | 10 | Bilişim Teknolojileri ve Yazılım | 6 tema, 26 konu, 78 sahne. Robot kodlama tahtası, piksel boyama, mantık anahtarları | v10.0, bitti |
 | 11 | Düzeltmeler | İçerik ve kullanım incelemesi v10.1'de işlendi. Kalan: Kemal'in notları, gerçek öğrenciyle deneme | sürüyor |
 | 12 | Oyunlar | Beşgen Fethi, Türkiye Kâşifi, Dedektif, Sayı Avı, Robot Parkuru. Yeni konu eklenince Fetih kendiliğinden kullanır; Dedektif dosyası için `oyun-veri.js` içindeki `DOSYA`ya kayıt eklenir | v11.0, bitti |
+| 13 | Güven | Soruda hata bildirme, ilerleme yedeği | v11.3, bitti |
 
 ## Yeni ders ekleme
 1. `ders.js`: `DERS.push({id,ad,i,r,tkv})`, `TEMA.push({ders,id,ad,alt,r,ev})`, `KONU.push({...})`. Örnek: `fen.js`.

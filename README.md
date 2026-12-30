@@ -11,7 +11,14 @@
 Konu sırası ve sınırlar: MEB Matematik (5-8) ve Fen Bilimleri (3-8) Dersi Öğretim Programları (2026), 5. sınıf. Resmî bir MEB uygulaması değildir. Reklam ve hesap yok, ilerleme yalnız cihazda durur. Yazı tipi: Lexend (SIL OFL 1.1).
 
 ## Dosyalar
-`mat-1.js`, `mat-2.js`, `fen.js`, `turkce.js`, `sosyal.js`, `ing.js`, `din.js` içerik · `cizim.js`, `fen-cizim.js` çizimler · `lab.js`, `fen-lab.js`, `turkce-lab.js`, `sosyal-lab.js`, `ing-lab.js`, `din-lab.js` etkinlikler · `sosyal-harita.js` harita verisi (iller: turkey-map-react, MIT; ülkeler: Natural Earth) · `gelistirici.js` bütün sayfaları gezme ve not alma ekranı · `cekirdek.js` motor · `karalama.js` karalama kâğıdı
+`mat-1.js`, `mat-2.js`, `fen.js`, `turkce.js`, `sosyal.js`, `ing.js`, `din.js` içerik · `cizim.js`, `fen-cizim.js` çizimler · `lab.js`, `fen-lab.js`, `turkce-lab.js`, `sosyal-lab.js`, `ing-lab.js`, `din-lab.js` etkinlikler · `sosyal-harita.js` harita verisi (iller: turkey-map-react, MIT; ülkeler: Natural Earth) · `gelistirici.js` bütün sayfaları gezme ve not alma ekranı · `cekirdek.js` motor · `karalama.js` karalama kâğıdı · `yedek.js` hata bildirme ve yedek
+
+## v11.3 (30 Aralık 2026)
+
+- **"Bu soruda hata mı var?"** Cevaptan sonra her sorunun altında, prova ve deneme sonuçlarında her cevabın içinde. Soru, uygulamanın cevabı ve öğrencinin cevabı Gelişim sayfasında birikir, "Hataları gönder" ile paylaşılır. Öğrencinin adı yazılmaz.
+- **Yedek:** Gelişim sayfasında "Yedek al" ilerlemeyi dosya olarak paylaşır ya da indirir, "Yedekten geri yükle" yeni telefonda açar. Dosya yüklenmeden önce denetlenir ve onay istenir.
+- Tarayıcıdan ilerlemeyi kalıcı saklaması istenir.
+- Yeni dosya: `yedek.js`.
 
 ## v11.2 (30 Aralık 2026)
 
