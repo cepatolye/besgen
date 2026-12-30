@@ -13,6 +13,14 @@ Konu sırası ve sınırlar: MEB Matematik (5-8) ve Fen Bilimleri (3-8) Dersi Ö
 ## Dosyalar
 `mat-1.js`, `mat-2.js`, `fen.js`, `turkce.js`, `sosyal.js`, `ing.js`, `din.js` içerik · `cizim.js`, `fen-cizim.js` çizimler · `lab.js`, `fen-lab.js`, `turkce-lab.js`, `sosyal-lab.js`, `ing-lab.js`, `din-lab.js` etkinlikler · `sosyal-harita.js` harita verisi (iller: turkey-map-react, MIT; ülkeler: Natural Earth) · `gelistirici.js` bütün sayfaları gezme ve not alma ekranı · `cekirdek.js` motor · `karalama.js` karalama kâğıdı
 
+## v9.6 (30 Aralık 2026)
+
+- **Din Kültürü ders anlatımı:** 21 konunun hikâyesi, kart anlatımları ve akılda kalsın bölümü yazıldı. Böylece altı dersin hepsinde konu önce anlatılıyor, soru sonra geliyor.
+- **63 hareketli sahne:** Güneş'i sürükleyip namaz vakitlerini görmek, bir rekâtın hareketlerini sürüklemek, caminin bölümlerini tanımak, sekiz köşeli yıldızı kareden kurmak gibi.
+- Peygamberler, aileleri ve melekler hiçbir sahnede çizilmez. Arapça okunuşlar seslendirilmez.
+- "Hz." kısaltmasında cümlenin ikiye bölünmesi düzeltildi, sesli okumada "Hazreti" denir.
+- Yeni dosyalar: `anlatim-din.js`, `hareket-din.js`.
+
 ## v9.5 (30 Aralık 2026)
 
 - **İngilizce ders anlatımı:** 26 konunun hikâyesi, kart anlatımları ve akılda kalsın bölümü yazıldı. Anlatım Türkçe, içindeki İngilizce sözler İngilizce sesle okunur.
