@@ -15,6 +15,7 @@ Kaynak: MEB'in 2026-2027'de 5. sınıfta uygulanan Türkiye Yüzyılı Maarif Mo
 | 9 | Ders anlatımı | Hikâyeli, sesli anlatım: Matematik bitti (v9.0), 89 hareketli sahnesiyle (v9.1). Fen bitti, 59 sahneyle (v9.2). Türkçe bitti, 66 sahneyle (v9.3). Sosyal bitti, 73 sahneyle (v9.4). İngilizce bitti, 57 sahneyle (v9.5). Din Kültürü bitti, 63 sahneyle (v9.6). Altı ders tamam | bitti |
 | 10 | Bilişim Teknolojileri ve Yazılım | 6 tema, 26 konu, 78 sahne. Robot kodlama tahtası, piksel boyama, mantık anahtarları | v10.0, bitti |
 | 11 | Düzeltmeler | İçerik ve kullanım incelemesi v10.1'de işlendi. Kalan: Kemal'in notları, gerçek öğrenciyle deneme | sürüyor |
+| 12 | Oyunlar | Beşgen Fethi, Türkiye Kâşifi, Dedektif, Sayı Avı, Robot Parkuru. Yeni konu eklenince Fetih kendiliğinden kullanır; Dedektif dosyası için `oyun-veri.js` içindeki `DOSYA`ya kayıt eklenir | v11.0, bitti |
 
 ## Yeni ders ekleme
 1. `ders.js`: `DERS.push({id,ad,i,r,tkv})`, `TEMA.push({ders,id,ad,alt,r,ev})`, `KONU.push({...})`. Örnek: `fen.js`.

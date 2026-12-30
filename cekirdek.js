@@ -1,7 +1,7 @@
 "use strict";
 // Beşgen: durum, gezinme, soru motoru, konu akışı, tekrar, yazılı provası, rapor.
-const SURUM="10.1",KEY="besgen.v1";
-const DEF={ad:"",ses:true,rahat:false,k:{},gor:{},yn:{},son:{},gun:{},kart:{},yz:{},yazili:[],dz:[],tema:"deniz",hdf:0,sr:0,srm:0,rek:{},kt:{},kd:{},dn:null,dnm:[],dnk:[],pl:null,dinle:1};
+const SURUM="11.0",KEY="besgen.v1";
+const DEF={ad:"",ses:true,rahat:false,k:{},gor:{},yn:{},son:{},gun:{},kart:{},yz:{},yazili:[],dz:[],tema:"deniz",hdf:0,sr:0,srm:0,rek:{},kt:{},kd:{},dn:null,dnm:[],dnk:[],pl:null,dinle:1,oy:{}};
 let S=Object.assign({},DEF);try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
 const kaydet=()=>{if(window.GEL)return;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const $=(s,r=document)=>r.querySelector(s),h=t=>{const e=document.createElement("template");e.innerHTML=t.trim();return e.content.firstElementChild};
@@ -23,7 +23,7 @@ const sonraki=id=>{const t=simdi(id);return [...temaK(t),...dK(id)].find(d=>kn(d
 // ---------- gezinme ----------
 const EKR={};let R_={s:"ana",p:null};
 function go(s,p=null,degis){try{history[degis?"replaceState":"pushState"]({s,p},"")}catch(e){}sus();ciz_(s,p)}
-function ciz_(s,p){if(window.speechSynthesis)speechSynthesis.cancel();R_={s,p};document.body.classList.remove("soruda");if(window.krKapat)krKapat();const v=$("#view");v.innerHTML="";v.className="ek-"+s;document.body.style.setProperty("--c","#2563c9");(EKR[s]||EKR.ana)(v,p);document.querySelectorAll("#nav button").forEach(b=>{const o=b.dataset.s===s||b.dataset.s==="konular"&&["ders","tema","konu"].includes(s);b.classList.toggle("on",o);o?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current")});scrollTo(0,0);kr()}
+function ciz_(s,p){if(window.speechSynthesis)speechSynthesis.cancel();R_={s,p};document.body.classList.remove("soruda");if(window.krKapat)krKapat();const v=$("#view");v.innerHTML="";v.className="ek-"+s;document.body.style.setProperty("--c","#2563c9");(EKR[s]||EKR.ana)(v,p);document.querySelectorAll("#nav button").forEach(b=>{const o=b.dataset.s===s||b.dataset.s==="konular"&&["ders","tema","konu"].includes(s)||b.dataset.s==="oyun"&&s.startsWith("oy_");b.classList.toggle("on",o);o?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current")});scrollTo(0,0);kr()}
 const kr=()=>window.krGoster&&krGoster();
 // telefonun geri tuşu: önce açık pencereyi ya da karalama kâğıdını kapatır, konu adımından konu sayfasına döner
 addEventListener("popstate",e=>{const a=$(".perde"),k=document.querySelector(".kr.ac [data-i=kapat]");if(a||k){a?a.remove():k.click();const ic=R_.s==="konu"&&document.body.classList.contains("soruda");history.pushState(ic?{...R_,ic:1}:R_,"");return}const o=e.state||{s:"ana"};ciz_(o.s,o.p)});
