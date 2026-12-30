@@ -13,6 +13,10 @@ Konu sırası ve sınırlar: MEB Matematik (5-8) ve Fen Bilimleri (3-8) Dersi Ö
 ## Dosyalar
 `mat-1.js`, `mat-2.js`, `fen.js`, `turkce.js`, `sosyal.js`, `ing.js`, `din.js` içerik · `cizim.js`, `fen-cizim.js` çizimler · `lab.js`, `fen-lab.js`, `turkce-lab.js`, `sosyal-lab.js`, `ing-lab.js`, `din-lab.js` etkinlikler · `sosyal-harita.js` harita verisi (iller: turkey-map-react, MIT; ülkeler: Natural Earth) · `gelistirici.js` bütün sayfaları gezme ve not alma ekranı · `cekirdek.js` motor · `karalama.js` karalama kâğıdı
 
+## v11.2 (30 Aralık 2026)
+
+- **Oyunların hepsi baştan açık.** Dosya, bölüm, seviye ve şehir kilitleri kalktı. Beşgen Fethi, üçten az konu bitmişse okulda bu haftaya kadar işlenen konulardan da sorar.
+
 ## v11.1 (30 Aralık 2026)
 
 - **Dedektif** artık doğal yönden oynanır: öğrenci ipucuna uyan kartlara dokunur, uymayanlar kendiliğinden düşer.
