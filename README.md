@@ -13,6 +13,14 @@ Konu sırası ve sınırlar: MEB Matematik (5-8) ve Fen Bilimleri (3-8) Dersi Ö
 ## Dosyalar
 `mat-1.js`, `mat-2.js`, `fen.js`, `turkce.js`, `sosyal.js`, `ing.js`, `din.js` içerik · `cizim.js`, `fen-cizim.js` çizimler · `lab.js`, `fen-lab.js`, `turkce-lab.js`, `sosyal-lab.js`, `ing-lab.js`, `din-lab.js` etkinlikler · `sosyal-harita.js` harita verisi (iller: turkey-map-react, MIT; ülkeler: Natural Earth) · `gelistirici.js` bütün sayfaları gezme ve not alma ekranı · `cekirdek.js` motor · `karalama.js` karalama kâğıdı
 
+## v8.0 (30 Aralık 2026)
+
+- **Ortak deneme:** Altı dersten 18 ya da 36 soru, okulda bu haftaya kadar işlenen konulardan. Süre yok, sorular arasında gezilir, yarıda bırakılıp aynı sorulardan sürer. Sonuçta ders ders durum, geçen denemeyle kıyas ve bütün çözümler var.
+- **Emin değilim işareti:** Sonuçta "emindin ama yanlış çıktı" ve "emin değildin ama bildin" sayıları görünür.
+- **Haftalık plan:** Öğrenci günlerini seçer. Her güne bir zorlandığı konu ve başka dersten bir sıradaki konu düşer, her işin nedeni yazar. Kalan işler dağıtılabilir, yeni haftada plan kendiliğinden kurulur.
+- **Dinle düğmesi:** Matematik, Fen, Türkçe ve Sosyal anlatım kartlarını telefon sesli okur.
+- Alt menüdeki "Yazılı", "Sınav" oldu. Yeni dosya: `deneme.js`.
+
 ## v7.0 (30 Aralık 2026)
 
 - **Desenin:** Geçilen her konu, beşgenlerden oluşan bir döşemeye (Kahire döşemesi) parça ekler. Sıra öğrencinin kendi çalışma sırasıdır. Parçaya dokununca konusu görünür, desen resim olarak kaydedilir.
