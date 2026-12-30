@@ -2,7 +2,7 @@
 // 5. sınıf matematik, ilk üç tema. Kaynak: MEB Ortaokul Matematik Dersi Öğretim Programı (2026), MAT.5.3, MAT.5.1 (1), MAT.5.4.
 // Yeni ders eklemek: DERS'e bir satır, TEMA'ya temaları ({ders:"..."}), KONU'ya konuları. Yol haritası YOL.md'de.
 const DERS=[{id:"mat",ad:"Matematik",i:"π",r:"#2563c9",tkv:x=>x>=914?x<1106?"g":x<1225?"s":"a":x<208?"a":x<326?"k":x<430?"v":x<528?"c":x<=625?"o":""}];
-const SIRADA=["Türkçe","Sosyal Bilgiler","İngilizce","Din Kültürü"];
+const SIRADA=["Sosyal Bilgiler","İngilizce","Din Kültürü"];
 const TEMA=[
 {id:"g",ad:"Geometrik Şekiller",alt:"Açılar, doğrular, çokgenler, çember",r:"#2563c9",ev:"Mutfakta üç dik açı, bir geniş açı ve iki paralel çizgi bulsun. Bulduklarını size göstersin."},
 {id:"s",ad:"Sayılar ve Problemler",alt:"Milyonlar, milyarlar ve dört işlem",r:"#c2410c",ev:"Bir market fişini birlikte inceleyin. Toplamı önce tahmin etsin, sonra hesaplasın."},
