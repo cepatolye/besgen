@@ -10,7 +10,7 @@ Kaynak: MEB'in 2026-2027'de 5. sınıfta uygulanan Türkiye Yüzyılı Maarif Mo
 | 4 | Sosyal Bilgiler | 6 öğrenme alanı, 22 konu, il ve komşu ülke haritaları | v4.0, bitti |
 | 5 | İngilizce | 8 tema, 26 konu, seslendirme ve kelime yarışı | v5.0, bitti |
 | 6 | Din Kültürü ve Ahlak Bilgisi | 5 ünite, 21 konu | v6.0, bitti |
-| 7 | Arayüz | 4. sınıf ile LGS arası ton: beşgen dolma animasyonu, büyüyen desen, kendi rekoru, renk teması | sırada |
+| 7 | Arayüz | 4. sınıf ile LGS arası ton: beşgen dolma animasyonu, büyüyen desen, kendi rekorları, renk teması | v7.0, bitti |
 | 8 | Bütün dersler | Ortak deneme, zayıf konuya göre haftalık plan, sesli okuma | |
 
 ## Yeni ders ekleme

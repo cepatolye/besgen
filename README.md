@@ -13,6 +13,15 @@ Konu sırası ve sınırlar: MEB Matematik (5-8) ve Fen Bilimleri (3-8) Dersi Ö
 ## Dosyalar
 `mat-1.js`, `mat-2.js`, `fen.js`, `turkce.js`, `sosyal.js`, `ing.js`, `din.js` içerik · `cizim.js`, `fen-cizim.js` çizimler · `lab.js`, `fen-lab.js`, `turkce-lab.js`, `sosyal-lab.js`, `ing-lab.js`, `din-lab.js` etkinlikler · `sosyal-harita.js` harita verisi (iller: turkey-map-react, MIT; ülkeler: Natural Earth) · `gelistirici.js` bütün sayfaları gezme ve not alma ekranı · `cekirdek.js` motor · `karalama.js` karalama kâğıdı
 
+## v7.0 (30 Aralık 2026)
+
+- **Desenin:** Geçilen her konu, beşgenlerden oluşan bir döşemeye (Kahire döşemesi) parça ekler. Sıra öğrencinin kendi çalışma sırasıdır. Parçaya dokununca konusu görünür, desen resim olarak kaydedilir.
+- **Dolan beşgen:** İlk denemede bilinen sorunun köşesi anında dolar. Telefonda hareket azaltma açıksa canlandırma çalışmaz.
+- **Beş renk teması:** Deniz, Orman, Mercan, Lavanta, Grafit.
+- **Kendi rekorları:** Geçen hafta ile bu hafta, seçilen haftalık gün hedefi, en iyi gün, üst üste hatasız soru, en iyi yazılı, en hızlı kelime yarışı. Başkasıyla karşılaştırma yok.
+- Ana ekran, Dersler ve Gelişim yenilendi, ders simgeleri çizildi. "Büyükler için" bölümü katlanır oldu.
+- Yeni dosya: `arayuz.js`.
+
 ## v6.0 (30 Aralık 2026)
 Din Kültürü eklendi: 5 ünite, 21 konu. Sure ve dua kartları, ayet sıralama, cami bölümlerini bulma, cami haritası, kavram yarışı. Altı ders tamamlandı.
 
