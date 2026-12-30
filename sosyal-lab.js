@@ -6,7 +6,7 @@ const ilNo=()=>IL[S.il]?+S.il:6;
 // bütün Türkiye: renk {plaka:renk}, nokta [[ad,x,y]] (IL ile aynı birim)
 const TRK=.318;
 const ilP=(rk={},w=1.6)=>Object.keys(IL).map(p=>`<path d="${IL[p][1]}" data-p="${p}" fill="${rk[p]||"#f6e3ad"}" stroke="#fff" stroke-width="${w}"/>`).join("");
-const pin=(P,o={})=>P.map(([ad,x,y,dx=0,dy=-9,a="middle"],i)=>O(x,y,o.r||5,(o.c||[])[i]||K.t,`stroke="#fff" stroke-width="1.5" data-y="${i}"`)+(o.et?HT(ad,x+dx,y+dy<13?y+18:y+dy,o.s||11.5).replace('text-anchor="middle"',`text-anchor="${a}"`):"")).join("");
+const pin=(P,o={})=>P.map(([ad,x,y,dx=0,dy=-9,a="middle"],i)=>O(x,y,o.r||5,(o.c||[])[i]||K.t,`stroke="#fff" stroke-width="1.5" data-y="${i}"`)+(o.et?HT(ad,a==="middle"?Math.max(4+ad.length*(o.s||11.5)*.29,Math.min(316-ad.length*(o.s||11.5)*.29,x+dx)):x+dx,y+dy<13?y+18:y+dy,o.s||11.5).replace('text-anchor="middle"',`text-anchor="${a}"`):"")).join("");
 const trH=({rk,P=[],et=1,c,s}={})=>svg(R(0,0,320,146,"#cfe6f5",12)+`<g transform="translate(1 3) scale(${TRK})">${ilP(rk)}</g>`+pin(P.map(([ad,p,ox=0,oy=0,...z])=>[ad,IL[p][2]*TRK+1+ox,IL[p][3]*TRK+3+oy,...z]),{et,c,s}),146);
 // bir il ve komşuları, yakınlaştırılmış
 const yakinIl=(p,{ac=[],rk={}}={})=>{const A=[p,...IL[p][4]].map(q=>[IL[q][2],IL[q][3]]),X=A.map(a=>a[0]),Y=A.map(a=>a[1]),x0=Math.min(...X),x1=Math.max(...X),y0=Math.min(...Y),y1=Math.max(...Y),k=Math.min(1.9,214/Math.max(60,x1-x0),170/Math.max(50,y1-y0)),H_=230,tx=160-(x0+x1)/2*k,ty=H_/2-(y0+y1)/2*k;

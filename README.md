@@ -13,6 +13,17 @@ Konu sırası ve sınırlar: MEB Matematik (5-8) ve Fen Bilimleri (3-8) Dersi Ö
 ## Dosyalar
 `mat-1.js`, `mat-2.js`, `fen.js`, `turkce.js`, `sosyal.js`, `ing.js`, `din.js` içerik · `cizim.js`, `fen-cizim.js` çizimler · `lab.js`, `fen-lab.js`, `turkce-lab.js`, `sosyal-lab.js`, `ing-lab.js`, `din-lab.js` etkinlikler · `sosyal-harita.js` harita verisi (iller: turkey-map-react, MIT; ülkeler: Natural Earth) · `gelistirici.js` bütün sayfaları gezme ve not alma ekranı · `cekirdek.js` motor · `karalama.js` karalama kâğıdı
 
+## v10.1 (30 Aralık 2026)
+
+İçerik ve kullanım incelemesinden sonraki düzeltme sürümü.
+
+- **Ders içerikleri:** Yedi derste bilgi, yazım ve anlatım düzeltmeleri. Din Kültürü'nde uygulaması ayrılan yerlere Şafii notu eklendi.
+- **Robot tahtası:** Bir bloğa dokununca yeni blok onun altına girer. Bloklar numaralı, tekrar sayısı − ve + ile değişir, "Baştan" geri alınabilir. Harita uzun kodda ekranda kalır.
+- **Yazılı provası** yarıda bırakılınca kaybolmaz. "Önceki" düğmesi ve boş soru uyarısı eklendi.
+- **Geri tuşu** konu adımından konu sayfasına döner, karalama kâğıdı açıksa önce onu kapatır. Anlatım kaldığı adımdan sürer.
+- Silme işlemleri ayrı düğmeyle onay ister. Yeni soru açılırken gelen ikinci dokunuş cevap sayılmaz.
+- Sahne yazılarında görünen `*` ve `~` işaretleri, harita kenarında kesilen il adları ve küçük metinler düzeltildi.
+
 ## v10.0 (30 Aralık 2026)
 
 - **Yedinci ders: Bilişim Teknolojileri ve Yazılım.** MEB programındaki 6 tema, 26 konu: bilişim ve hayatımız, dijital ürün tasarımı, ağlar, etik ve güvenlik, yapay zekâ, yazılım ve kodlama. Toplam 176 konu.
