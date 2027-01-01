@@ -8,10 +8,14 @@
 - **Yazılı provası:** seçilen temalardan 10 soru, ipucu yok, sonuç en sonda.
 - **Sorular:** 645 hazır soru, 355 soru üreteci (sayıları her seferinde değişir).
 
-Konu sırası ve sınırlar: MEB Matematik (5-8) ve Fen Bilimleri (3-8) Dersi Öğretim Programları (2026), 5. sınıf. Resmî bir MEB uygulaması değildir. Reklam ve hesap yok, ilerleme yalnız cihazda durur. Yazı tipi: Lexend (SIL OFL 1.1).
+Konu sırası ve sınırlar: MEB Matematik (5-8) ve Fen Bilimleri (3-8) Dersi Öğretim Programları (2026), 5. sınıf. Resmî bir MEB uygulaması değildir. Reklam ve hesap yok, ilerleme yalnız cihazda durur. Adsız kullanım sayısı GoatCounter'a gider, Gelişim > Ayarlar bölümünden kapanır. Yazı tipi: Lexend (SIL OFL 1.1).
 
 ## Dosyalar
-`mat-1.js`, `mat-2.js`, `fen.js`, `turkce.js`, `sosyal.js`, `ing.js`, `din.js` içerik · `cizim.js`, `fen-cizim.js` çizimler · `lab.js`, `fen-lab.js`, `turkce-lab.js`, `sosyal-lab.js`, `ing-lab.js`, `din-lab.js` etkinlikler · `sosyal-harita.js` harita verisi (iller: turkey-map-react, MIT; ülkeler: Natural Earth) · `gelistirici.js` bütün sayfaları gezme ve not alma ekranı · `cekirdek.js` motor · `karalama.js` karalama kâğıdı · `bildir.js` hata bildirme
+`mat-1.js`, `mat-2.js`, `fen.js`, `turkce.js`, `sosyal.js`, `ing.js`, `din.js` içerik · `cizim.js`, `fen-cizim.js` çizimler · `lab.js`, `fen-lab.js`, `turkce-lab.js`, `sosyal-lab.js`, `ing-lab.js`, `din-lab.js` etkinlikler · `sosyal-harita.js` harita verisi (iller: turkey-map-react, MIT; ülkeler: Natural Earth) · `gelistirici.js` bütün sayfaları gezme ve not alma ekranı · `cekirdek.js` motor · `karalama.js` karalama kâğıdı · `bildir.js` hata bildirme · `sayac.js` adsız kullanım sayısı
+
+## v11.5 (1 Ocak 2027)
+
+- Adsız kullanım sayısı: açılan konu, anlatım ve oyun, biten sorular, yanlış yapılan soru. Ad ve yazılan cevap gönderilmez. Çerez yok, dış kod yok, kapatılabilir.
 
 ## v11.4.1 (30 Aralık 2026)
 
